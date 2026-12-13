@@ -1,0 +1,25 @@
+{
+  "name": "tic-tac-toe-ultimate-arena",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TIC TAC TOE: ULTIMATE ARENA - A premium browser gaming experience powered by Phaser 3, GSAP, Howler.js, and Vite.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "test:watch": "vitest",
+    "generate:audio": "node scripts/generate-audio.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "howler": "^2.2.4",
+    "lucide": "^0.468.0",
+    "phaser": "^3.87.0"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.1",
+    "vitest": "^2.1.8"
+  }
+}

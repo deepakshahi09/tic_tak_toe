@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0d11" />
+  <meta name="description" content="Tic Tac Toe: Ultimate Arena — A tactical 3x3 strategy game with adaptive Minimax AI, local multiplayer, and studio audio." />
+  <title>Tic Tac Toe: Ultimate Arena</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/images/logo.svg" />
+</head>
+<body>
+  <div id="app">
+    <!-- Phaser 3 Canvas Mount -->
+    <div id="game-canvas-container" aria-hidden="true"></div>
+
+    <!-- Accessible Live Announcer -->
+    <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Interactive UI Overlay -->
+    <div id="ui-root" class="ui-root"></div>
+
+    <!-- Toast Notifications -->
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
